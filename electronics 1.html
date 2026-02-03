@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopify</title>
+    <link rel="icon" type="image/jpg" href="./090f5516b8b09acf34fd4d55517c2e24.jpg">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header{
+            height: 70px;
+            width: 100%;
+            background: linear-gradient(to right, #000000, #0f9b0f);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            padding: 20px;
+        }
+        header img{
+            height: 50px;
+            width: 180px;
+            border-radius: 10px;
+        }
+        nav{
+            width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+        }
+        nav a{
+            color: white;
+            font-size: large;
+            text-decoration: none;
+        }
+        nav a:hover{
+            color: greenyellow;
+            border-bottom: 2px solid greenyellow;
+            border-radius: 5px;
+        }
+        main{
+            text-align: center;
+            margin-top: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            color: #0f9b0f;
+        }
+        #product-lists{
+            /* border-radius: 20px; */
+            margin: 50px;
+            margin-left: 160px;
+            width: 80%;
+            height: auto;
+            /* background-color: antiquewhite; */
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-around;
+            gap: 30px;
+        }
+        .product-card{
+            height: 250px;
+            width: 250px;
+            border-radius: 15px;
+            /* background: linear-gradient(to right, #56ab2f, #a8e063ba); */
+            background-color: whitesmoke;
+            display: flex;
+            /* flex-wrap: wrap; */
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            /* gap: 10px; */
+            transition: all 0 2 ease;
+        }
+        .product-card button{
+            width: 200px;
+            height: 40px;
+            border-radius: 10px;
+            background-color: #0f9b0f;
+            font-size: medium;
+            border-color: #0f9b0f;
+            color: white;
+        }
+        .product-card img{
+            border-radius: 10px;
+        }
+        .product-card:hover{
+            transform: scale(1.02);
+            box-shadow: 0px 10px 20px rgba(7, 130, 24, 0.4);
+        }
+        .product-card button:hover{
+            background-color: whitesmoke;
+            color: #0f9b0f;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- <h1>Shopify</h1> -->
+        <img src="./shopify_20stores_c44af6fe-9f3b-489f-ab4f-dc443af9879ef.jpg" alt="">
+        <nav>
+        <a href="./homepage 1.html">Home Page</a>
+        <a href="./cartpage 1.html">Cart Page</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Electronics Items</h2>
+    </main>
+    <section id="product-lists">
+        
+
+    </section>
+</body>
+    
+<script>
+
+let productData=[
+    {
+        id:2,
+        name:"Samsung phone",
+        price:18899,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTuwj_5JC9-KuPBvu3YpFzrOICgT-vyYTBGg&s",
+        category:"Electronics"
+    },
+    {
+        id:4,
+        name:"Fridge",
+        price:36000,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80T-IrY_qr8bOdEIf-GSXIAd99BJAGaQMyw&s",
+        category:"Electronics"
+    },
+    {
+        id:7,
+        name:"iphone",
+        price:18899,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdjxA4-jlECytxXWi100sXAUDAl8RW6aoVpA&s",
+        category:"Electronics"
+    },
+    {
+        id:9,
+        name:"Sony TV",
+        price:46000,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDretZjeD-M60nBcn1LHSglEZ-VtO8JBxDMQ&s",
+        category:"Electronics"
+    },
+    {
+        id:12,
+        name:"Samsung Laptop",
+        price:90999,
+        image:"https://m.media-amazon.com/images/I/81Bfvg5morL._AC_UF1000,1000_QL80_.jpg",
+        category:"Electronics"
+    },
+    {
+        id:14,
+        name:"Ceiling Fan",
+        price:6000,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ1IDHJsu-DOrN7Ys44dg6v4gc1zZYCBijkQ&s",
+        category:"Electronics"
+    },
+    {
+        id:17,
+        name:"Samsung phone",
+        price:18899,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTuwj_5JC9-KuPBvu3YpFzrOICgT-vyYTBGg&s",
+        category:"Electronics"
+    },
+    {
+        id:19,
+        name:"Fridge",
+        price:36000,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80T-IrY_qr8bOdEIf-GSXIAd99BJAGaQMyw&s",
+        category:"Electronics"
+    },
+    {
+        id:22,
+        name:"iphone",
+        price:18899,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdjxA4-jlECytxXWi100sXAUDAl8RW6aoVpA&s",
+        category:"Electronics"
+    },
+    {
+        id:24,
+        name:"Sony TV",
+        price:46000,
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDretZjeD-M60nBcn1LHSglEZ-VtO8JBxDMQ&s",
+        category:"Electronics"
+    },
+]
+console.log(productData);
+
+function displayProducts(data) {
+    let item=document.getElementById('product-lists')
+    console.log(item);
+    item.innerHTML= data.map((product)=>`
+        <div class="product-card">
+            <img src=${product.image} height="150px" width="150px" alt="">
+            <h3>${product.name}</h3>
+            <h5>₹ ${product.price}</h5>
+            <button onclick="addToCart(${product.id})">Add To Cart</button>
+        </div>
+    `).join(" ")
+}
+displayProducts(productData)
+
+
+function addToCart(id){
+
+    let cart=JSON.parse(localStorage.getItem('cart'))||[]
+    console.log(cart);
+
+    let item=productData.find(p=>p.id===id)
+    cart.push(item)
+
+    alert(`${item.name} added to cart`)
+
+    localStorage.setItem('cart',JSON.stringify(cart))
+
+    console.log(cart);
+    
+}
+</script>
+</html>

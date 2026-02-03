@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopify</title>
+    <link rel="icon" type="image/jpg" href="./090f5516b8b09acf34fd4d55517c2e24.jpg">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        header{
+            height: 70px;
+            width: 100%;
+            background: linear-gradient(to right, #000000, #0f9b0f);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            padding: 20px;
+        }
+        header img{
+            height: 50px;
+            width: 180px;
+            border-radius: 10px;
+        }
+        nav{
+            width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+        }
+        nav a{
+            color: white;
+            font-size: large;
+            text-decoration: none;
+        }
+        nav a:hover{
+            color: greenyellow;
+            border-bottom: 2px solid greenyellow;
+            border-radius: 5px;
+        }
+        main{
+            text-align: center;
+            margin-top: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            color: #0f9b0f;
+        }
+        #cart-layout{
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+            margin-top: 20px;
+        }
+        #cart-items{
+            width: 70%;
+            height: auto;
+            display: inline-block;
+            /* background-color: gainsboro; */
+            border-radius: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .cart-items{
+            margin: 30px;
+            height: 250px;
+            width: 250px;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: whitesmoke;
+            border-radius: 20px;
+            transition: all 0s 0s ease;
+        }
+        .cart-items:hover{
+            transform: scale(1.02);
+            box-shadow: 0px 10px 20px rgba(7, 130, 24, 0.4);
+        }
+        .cart-items img{
+            border-radius: 10px;
+        }
+        .cart-items button{
+            height: 40px;
+            width: 150px;
+            border-color: #0f9b0f;
+            background-color: #0f9b0f;
+            color: white;
+            border-radius: 10px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: large;
+        }
+        .cart-items button:hover{
+            background-color: white;
+            color: #0f9b0f;
+            cursor: pointer;
+        }
+        .cart-summary{
+            background-color: whitesmoke;
+            height: 200px;
+            width: 23%;
+            border-radius: 20px;
+            
+            display: inline-block;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .cart-summary button{
+            height: 40px;
+            width: 180px;
+            border-color: #0f9b0f;
+            background-color: #0f9b0f;
+            color: white;
+            font-size: large;
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 10px;
+        }
+        .cart-summary button:hover{
+            background-color: white;
+            color: #0f9b0f;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- <h1>Shopify</h1> -->
+        <img src="./shopify_20stores_c44af6fe-9f3b-489f-ab4f-dc443af9879ef.jpg" alt="">
+        <nav>
+        <a href="./homepage 1.html">Home Page</a>
+        <a href="./cartpage 1.html">Cart Page</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Your Cart Items</h2>
+    </main>
+    <div id="cart-layout">
+        <section id="cart-items">
+
+        </section>
+
+        <section class="cart-summary"> 
+            <h2 id="total"></h2>
+            <button onclick="clearCart()" >Clear Cart</button>
+            <button onclick="checkOut()" >Checkout</button>
+        </section>
+    </div>
+</body>
+<script src="./cartpage 1.js"></script>
+</html>
